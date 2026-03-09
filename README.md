@@ -1,3 +1,12 @@
+Analizador de crypto monedas, que trae la informacion de una API, simulando un proyecto real con api, contiene menu interactivo que permite al usuario agregar mas cryptos, guardarlas en formato JSON para que perduren en la base de datos, las cuales se cargan al comenzar el programa.
+
+Utilizacion de Apis, import Json, Request.
+    
+    
+    
+#------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    
+    NOTAS PERSONALES:
     #pido crypto al user a traves de funcion con input.
     new_crypto=get_crypto_from_user()
     
